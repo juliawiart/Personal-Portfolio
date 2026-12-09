@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Projects - Julia Wiart</title>
-<meta name="description" content="Julia Wiart's projects - Wing Foil Force Measurement System capstone and a dynamic systems modelling project.">
+<meta name="description" content="Julia Wiart's projects - Wing Foil Force Measurement System capstone, wave energy converter mooring and PTO design, solar panel roof rack FEA, a dynamic systems modelling project, and a retractable river sensor mount.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23EAEFD3'/%3E%3Cpath d='M6 26 L6 6 L26 6' fill='none' stroke='%23505168' stroke-width='2.5'/%3E%3Ccircle cx='6' cy='26' r='2' fill='%23DCC48E'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -56,6 +56,38 @@
 
       <div class="project-card reveal">
         <div class="project-images">
+          <img class="project-image" src="mount.jpg" alt="Mount" style="object-fit:cover;">
+          <img class="project-image" src="mount-2.jpg" alt="Mount" style="object-fit:cover;">
+        </div>
+        <h3>Retractable River Sensor Mount</h3>
+        <div class="project-meta">Co-op Project</div>
+        <ul>
+          <li>Collaborated with a machinist to develop a retractable river-mount for a sensor, refining the initial concept into a telescoping, pin-and-hole square-tubing design.</li>
+          <li>Performed engineering calculations to confirm the mount could withstand the high current loads of the Skeena River.</li>
+          <li>Produced fabrication drawings and DXFs for laser cutting, and worked with the machinist through to final machining.</li>
+          <li>Deployed the mount in the field, where it remains in active use.</li>
+        </ul>
+      </div>
+    
+
+      <div class="project-card reveal">
+        <div class="project-images">
+          <img class="project-image" src="wec.jpg" alt="Point-absorber wave energy converter with mooring lines in storm conditions, simulated in ProteusDS" style="object-fit:cover;">
+          <img class="project-image" src="wec-2.jpg" alt="Scatter plot of spectral peak period versus significant wave height with the design storm marked" style="object-fit:cover;">
+          <img class="project-image" src="wec-3.jpg" alt="Tidal current speed versus tidal elevation with ebb, flood, and edge cases" style="object-fit:cover;">
+        </div>
+        <h3>Mooring &amp; PTO Design for a Wave Energy Converter</h3>
+        <div class="project-meta">Course Project · Metocean Data Analysis · Team of 4</div>
+        <ul>
+          <li>Collected and processed wind, wave, and tidal current data for Dixon Entrance, Haida Gwaii, to define a 20-year design storm (2% exceedance, ~990-year return period).</li>
+          <li>Derived the design storm values used in the mooring simulations: 6.65 m significant wave height, 10.6 s wave period, 18.9 m/s wind, and 0.60 m/s tidal current, including tidal edge cases.</li>
+          <li>Identified the site's most frequent wave period, which the team used to tune PTO stiffness and damping for ~4 kW average power output.</li>
+          <li>Team designed a semi-taut nylon mooring (3 lines, 850 kg clump weight) in ProteusDS with a minimum safety factor of 8.3.</li>
+        </ul>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="project-images">
           <img class="project-image" src="dynamic-systems.jpg" alt="Modelling and Simulation of Dynamic Systems" style="object-fit:cover;">
           <img class="project-image" src="dynamic-systems-2.jpg" alt="Modelling and Simulation of Dynamic Systems, second view" style="object-fit:cover;">
           <img class="project-image" src="dynamic-systems-3.jpg" alt="Modelling and Simulation of Dynamic Systems, third view" style="object-fit:cover;">
@@ -71,19 +103,19 @@
 
       <div class="project-card reveal">
         <div class="project-images">
-          <img class="project-image" src="mount.jpg" alt="Mount" style="object-fit:cover;">
-          <img class="project-image" src="mount-2.jpg" alt="Mount" style="object-fit:cover;">
+          <img class="project-image" src="roof-rack.png" alt="Close-up FEA stress contour at the slotted connection point of the solar panel rack under a pothole impact, 130 MPa maximum elemental stress" style="object-fit:cover;">
         </div>
-        <h3>Retractable River Sensor Mount</h3>
-        <div class="project-meta">Co-op Project</div>
+        <h3>Solar Panel Roof Rack: Design &amp; Simulation</h3>
+        <div class="project-meta">Course Project · FEA · Team of 3</div>
         <ul>
-          <li>Collaborated with a machinist to develop a retractable river-mount for a sensor, refining the initial concept into a telescoping, pin-and-hole square-tubing design.</li>
-          <li>Performed engineering calculations to confirm the mount could withstand the high current loads of the Skeena River.</li>
-          <li>Produced fabrication drawings and DXFs for laser cutting, and worked with the machinist through to final machining.</li>
-          <li>Deployed the mount in the field, where it remains in active use.</li>
+          <li>Performed the FEA in NX for a redesigned vehicle roof-mounted solar panel rack (lightweight, low-drag, &plusmn;30&deg; tilt with 90&deg; rotation to shed snow), including two mesh studies and constraint setup.</li>
+          <li>Ran a static analysis with a 250 N snow load: 0.47 mm maximum displacement and 55 MPa maximum elemental stress.</li>
+          <li>Simulated four driving events (hard braking, hard cornering, acceleration, 5g pothole impact) plus a combined critical case. Elemental stresses stayed under the aluminum's 280 MPa yield strength in every case (peak 248 MPa, hard cornering).</li>
+          <li>Flagged nodal stress peaks above yield for mesh refinement, and separately checked the glass panel (3.5 MPa against a 34.2 MPa yield strength).</li>
+          <li>Team also completed the CAD, motion study, and a CFD wind-tunnel simulation at 60 km/h.</li>
         </ul>
       </div>
-
+    </div>
   </section>
 
 </main>
@@ -93,7 +125,7 @@
     <div class="footer-contact">
       <a href="mailto:juliawiart2@gmail.com">juliawiart2@gmail.com</a>
     </div>
-    <span class="footer-rev">© 2026 Julia Wiart · Rev. Aug 2026</span>
+    <span class="footer-rev">© 2026 Julia Wiart · Rev. Dec 2026</span>
   </div>
 </footer>
 </div>
